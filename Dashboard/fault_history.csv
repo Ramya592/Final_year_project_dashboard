@@ -1,0 +1,10 @@
+Timestamp,Pole ID,Event Type,Details
+2026-02-19 14:55:23,P_CHE_Z1_S1_P1,ASSIGNMENT,Assigned to lineman_b by admin
+2026-02-19 14:55:27,P_CHE_Z1_S1_P1,ASSIGNMENT,Assigned to lineman_b by admin
+2026-02-19 14:58:08,P_CHE_Z1_S1_P1,ASSIGNMENT,Assigned to lineman_a by admin
+2026-02-19 14:59:27,P_CHE_Z1_S1_P1,ASSIGNMENT,Assigned to lineman_a by admin
+2026-02-19 14:59:31,P_KAN_Z1_S1_P1,ASSIGNMENT,Assigned to lineman_a by admin
+2026-02-19 14:59:40,P_COI_Z1_S1_P1,ASSIGNMENT,Assigned to lineman_a by admin
+2026-02-19 14:59:48,P_COI_Z1_S1_P1,ASSIGNMENT,Assigned to lineman_b by admin
+2026-02-21 18:46:25,P_CHE_Z1_S1_P1,ASSIGNMENT,Assigned to lineman_a by admin
+2026-02-21 18:46:41,P_COI_Z1_S1_P1,ASSIGNMENT,Assigned to lineman_a by admin
